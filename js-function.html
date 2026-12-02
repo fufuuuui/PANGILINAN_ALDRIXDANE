@@ -1,0 +1,53 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Function</title>
+</head>
+<body>
+    <h1>Javascript Function Demo</h1>
+    <p>This page demomstrate javascript function</p>
+
+    <!-- Button to trigger the result -->
+    <button onclick="runStandarFunction()">Run Standard Function (Add 3 + 10)</button>
+    <button onclick="runArrowFunction()">Run Standard Function (Add 3 + 10)</button>
+
+    <br><br>
+    
+    <div id="result">The result will appear here..</div>
+
+    <script>
+        const outputDiv = document.getElementById('result');
+
+        // conver
+
+        function greet(name)
+        {
+            return "Hello" + name;
+        }
+
+        const greet = (name) => "Helle" + name;
+
+        //Standard Function
+        function addNumber(a, b)
+        {
+            return a + b;
+        }
+        //Arrow Function
+        const addarrow = (a , b) => a + b;
+
+        //Wrapper Function
+        function runStandarFunction()
+        {
+            const result = addNumber(3, 10);
+            outputDiv.innerHTML = "<strong>Standard Function Result: </strong>" + result;
+        }
+        //Standard Arrow Function
+        const runArrowFunction = () =>
+        {
+            const result = addarrow(3, 10);
+            outputDiv.innerHTML = "<strong>Arrow Function Result: </strong>" + result;
+        }
+    </script>
+</body>
+</html>

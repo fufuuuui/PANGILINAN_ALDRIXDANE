@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ATMSimulation-Pangilinan/1.0.0": {
+        "runtime": {
+          "ATMSimulation-Pangilinan.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ATMSimulation-Pangilinan/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the Number</title>
+  </head>
+  <body>
+    <h1>Guess the secret number!</h1>
+    <input id="text" type="text" />
+    <button onclick="submitGuess(text.value)">Submit Guess</button>
+    <button onclick="startOver()">Start Over</button>
+
+    <p id="rel">""</p>
+    <p>Guesses: <span id="try">0</span></p>
+    <script>
+      let num = Math.floor(Math.random() * 100);
+      let num1 = 0;
+
+      function submitGuess(a) {
+        if (a == num) {
+          document.getElementById("rel").textContent = '"You guess it!!!"';
+        } else if (a > num) {
+          document.getElementById("rel").textContent = '"Too high!!!"';
+        } else if (a < num) {
+          document.getElementById("rel").textContent = '"Too low!!!"';
+        }
+        num1 = num1 + 1;
+        document.getElementById("try").textContent = num1;
+
+        if (num1 >= 10) {
+          num = Math.floor(Math.random() * 100);
+          num1 = 0;
+          document.getElementById("rel").innerHTML = '"You lose"';
+          document.getElementById("try").innerHTML = "";
+          document.getElementById("text").value = "";
+        }
+      }
+
+      function startOver() {
+        num = Math.floor(Math.random() * 100);
+        num1 = 0;
+        document.getElementById("rel").innerHTML = '""';
+        document.getElementById("try").innerHTML = "";
+        document.getElementById("text").value = "";
+      }
+    </script>
+  </body>
+</html>

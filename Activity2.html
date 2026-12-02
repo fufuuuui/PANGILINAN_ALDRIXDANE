@@ -1,0 +1,40 @@
+<!DOCTYPE html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="WelcomeMessage"></h1>
+    <section>
+        <p>Player: <span id="playerName"></span></p>
+        <p>Score: <span id="playerScore"></span></p>
+        <button id="actionBtn">Add 2 points</button>
+    </section>
+    <script>
+        const PlayerName = "fufuu"; //String
+        let PlayerScore = 10; //Integer
+        let isGameActive = true; //Boolean
+        let bonusLife; //Undefined
+        let WelcomeBack = "Welcome back, " + PlayerName + "!";
+
+        document.getElementById("WelcomeMessage").textContent = WelcomeBack;
+        document.getElementById("playerName").textContent = PlayerName;
+        document.getElementById("playerScore").textContent = PlayerScore;
+        //Operators
+        const actionBtn = document.getElementById("actionBtn");
+        actionBtn.addEventListener("click",function(){
+            //Arithemetic Operator (+)
+            PlayerScore = PlayerScore + 2;
+            //String Concatenation (+)
+            let message = "Welcome back, " + PlayerName + "! Current Score: " + PlayerScore;
+            console.log(message);
+
+            //Comparison Operator (<=)
+
+            //Update Elements
+            document.getElementById("playerScore").textContent = PlayerScore
+        });
+    </script>
+</body>
+</html>

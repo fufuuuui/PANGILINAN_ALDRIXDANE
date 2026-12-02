@@ -1,0 +1,47 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <h1>Calculator</h1>
+
+    <input type="text" name="" id="input1">
+    <span id="operation">+</span>
+    <input type="text" name="" id="input2">
+    <span><strong> = <span id="result"></span></strong></span>
+
+    <br><br>
+
+    <button onclick="plus(input1.value, input2.value)">+</button>
+    <button onclick="minus(input1.value, input2.value)">-</button>
+    <button onclick="divide(input1.value, input2.value)">/</button>
+    <button onclick="times(input1.value, input2.value)">*</button>
+    
+    <br>
+
+    <script>
+        function plus(a, b)
+        {
+            document.getElementById("operation").textContent = "+";
+            document.getElementById("result").textContent = Number(a) + Number(b);
+        }
+        function minus(a, b)
+        {
+            document.getElementById("operation").textContent = "-";
+            document.getElementById("result").textContent = Number(a) - Number(b);
+        }
+        function divide(a, b)
+        {
+            document.getElementById("operation").textContent = "/";
+            document.getElementById("result").textContent = Number(a) / Number(b);
+        }
+        function times(a, b)
+        {
+            document.getElementById("operation").textContent = "*";
+            document.getElementById("result").textContent = Number(a) * Number(b);
+        }
+    </script>
+</body>
+</html>

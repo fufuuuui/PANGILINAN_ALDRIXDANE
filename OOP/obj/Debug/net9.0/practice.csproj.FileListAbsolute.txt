@@ -1,0 +1,15 @@
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\bin\Debug\net9.0\practice.exe
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\bin\Debug\net9.0\practice.deps.json
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\bin\Debug\net9.0\practice.runtimeconfig.json
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\bin\Debug\net9.0\practice.dll
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\bin\Debug\net9.0\practice.pdb
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\practice.GeneratedMSBuildEditorConfig.editorconfig
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\practice.AssemblyInfoInputs.cache
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\practice.AssemblyInfo.cs
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\practice.csproj.CoreCompileInputs.cache
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\practice.sourcelink.json
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\practice.dll
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\refint\practice.dll
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\practice.pdb
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\practice.genruntimeconfig.cache
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\OOP\obj\Debug\net9.0\ref\practice.dll

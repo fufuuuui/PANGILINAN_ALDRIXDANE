@@ -1,0 +1,14 @@
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\bin\Debug\net9.0\ATMSimulation-Pangilinan.exe
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\bin\Debug\net9.0\ATMSimulation-Pangilinan.deps.json
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\bin\Debug\net9.0\ATMSimulation-Pangilinan.runtimeconfig.json
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\bin\Debug\net9.0\ATMSimulation-Pangilinan.dll
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\bin\Debug\net9.0\ATMSimulation-Pangilinan.pdb
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\ATMSimulation-Pangilinan.GeneratedMSBuildEditorConfig.editorconfig
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\ATMSimulation-Pangilinan.AssemblyInfoInputs.cache
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\ATMSimulation-Pangilinan.AssemblyInfo.cs
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\ATMSimulation-Pangilinan.csproj.CoreCompileInputs.cache
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\ATMSimulation-Pangilinan.dll
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\refint\ATMSimulation-Pangilinan.dll
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\ATMSimulation-Pangilinan.pdb
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\ATMSimulation-Pangilinan.genruntimeconfig.cache
+\\win-9u77nfs6td3\folder redirection\ihub3\My Documents\PANGILINAN_ALDRIXDANE\ATMSimulation-Pangilinan\obj\Debug\net9.0\ref\ATMSimulation-Pangilinan.dll
